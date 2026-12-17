@@ -1,7 +1,5 @@
 name: Refresh profile
 on:
-  push:
-    branches: ['fix/profile-refresh-rate-limit']
   workflow_dispatch:
   schedule:
     - cron: '27 10 * * *'
