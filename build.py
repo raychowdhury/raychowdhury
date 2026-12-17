@@ -6,12 +6,18 @@ from PIL import Image, ImageOps
 from html import escape
 
 user='raychowdhury'
+profile_api='https://api.github.com/users/'+user
 def fetch(url,key):
     if os.getenv('LOCAL_SNAPSHOT'):
         return Path('/tmp/'+key).read_bytes()
-    return urlopen(Request(url,headers={'User-Agent':'ray-profile'}),timeout=30).read()
+    request=Request(url,headers={'User-Agent':'ray-profile'})
+    token=os.getenv('GITHUB_TOKEN') if url==profile_api else None
+    if token:
+        # Do not forward the token if the API redirects this request.
+        request.add_unredirected_header('Authorization','Bearer '+token)
+    return urlopen(request,timeout=30).read()
 
-profile=json.loads(fetch('https://api.github.com/users/'+user,'user'))
+profile=json.loads(fetch(profile_api,'user'))
 photo=Image.open(io.BytesIO(fetch(profile['avatar_url'],'avatar')))
 pixels=ImageOps.autocontrast(photo.convert('L').resize((40,40)),cutoff=2)
 calendar=fetch('https://github.com/users/'+user+'/contributions','cal').decode()
