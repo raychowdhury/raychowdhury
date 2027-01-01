@@ -1,11 +1,14 @@
 ![Rayhan Chowdhury’s pixel studio overlooking Manhattan. A monitor shows recent public commits beside a sleeping cat.](./studio/window.svg)
 
-## Hi, I’m Rayhan Chowdhury
+## Hi, I'm Rayhan Chowdhury
 
-I’m a software engineer in New York. I build e-invoicing systems for the Middle East and explore how AI can help teams check invoices against tax rules.
+I'm an engineering manager based between Dubai and New York. I lead a team of 7 engineers building a multi-country e-invoicing platform for the GCC, with a focus on ZATCA compliance. I'm also a co-founder of Hash Solutions, an e-invoicing middleware company.
 
-**I work with** Python, TypeScript, Angular, React, Swift and AWS.  
-**I’m learning** how to train and evaluate machine learning models.
+I'm exploring how AI can help teams validate invoices against tax rules.
+
+**I work with** Python/FastAPI, TypeScript, React/Next.js, Postgres, Redis, Docker and AWS.  
+**I also use** Go, Angular and SwiftUI.  
+**I'm learning** how to train and evaluate machine learning models.
 
 ## Selected projects
 
