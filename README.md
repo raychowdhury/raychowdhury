@@ -2,7 +2,7 @@
 
 ## Hi, I'm Rayhan Chowdhury
 
-I'm an engineering manager based between Dubai and New York. I lead a team of 7 engineers building a multi-country e-invoicing platform for the GCC, with a focus on ZATCA compliance. I'm also a co-founder of Hash Solutions, an e-invoicing middleware company.
+I'm an engineering manager based between Dubai and New York. I lead a team of 7 engineers building a multi-country e-invoicing platform for the GCC, with a focus on ZATCA compliance.
 
 I'm exploring how AI can help teams validate invoices against tax rules.
 
